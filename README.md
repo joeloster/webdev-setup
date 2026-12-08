@@ -26,6 +26,4 @@ Requires node and npm
 - git clone git@github.com:joeloster/webSetup.git .
 - rm -rf .git
 - rm -rf README.md
-- cd backend / frontend
-- npm i
-- connect to own git repo
+- 'npm i' in backend and frontend
